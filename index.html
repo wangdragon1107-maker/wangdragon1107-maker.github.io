@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>王睿瑜 | Digital Name Card</title>
+  <meta name="description" content="王睿瑜的單頁式個人電子名片，包含背景、目標、優勢與聯絡資訊。">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="aura-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Back to top">
+      <span class="brand-mark">RY</span>
+      <span data-i18n="brand">王睿瑜</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#work" data-i18n="navWork">事蹟</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="actions">
+      <button class="pill-button" id="themeToggle" type="button" aria-label="Toggle theme">
+        <span class="icon" aria-hidden="true">◐</span>
+        <span data-i18n="themeDark">深色</span>
+      </button>
+      <button class="pill-button" id="langToggle" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="eyebrow">數位產品設計師 / 前端創作者</p>
+        <h1 class="hero-title reveal" data-i18n="heroTitle">把複雜想法，做成一眼就想靠近的體驗。</h1>
+        <p class="hero-text reveal" data-i18n="heroText">我是王睿瑜，喜歡吃美食、旅遊與打籃球。曾經讀過中醫系，即將攻讀牙醫系，希望把醫療背景轉化成能改善照護體驗的智慧系統。</p>
+        <div class="hero-actions reveal">
+          <a class="primary-link" href="#contact" data-i18n="heroCta">交換名片</a>
+          <a class="secondary-link" href="#work" data-i18n="heroAlt">看我的事蹟</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Portrait style visual">
+        <div class="device-shell">
+          <div class="portrait-card">
+            <div class="portrait-orbit"></div>
+            <div class="portrait-head"></div>
+            <div class="portrait-body"></div>
+            <div class="signal signal-one"></div>
+            <div class="signal signal-two"></div>
+            <div class="signal signal-three"></div>
+          </div>
+        </div>
+        <div class="floating-stat stat-one">
+          <span data-i18n="statOneValue">42</span>
+          <small data-i18n="statOneLabel">個互動原型</small>
+        </div>
+        <div class="floating-stat stat-two">
+          <span data-i18n="statTwoValue">8.9</span>
+          <small data-i18n="statTwoLabel">秒內理解故事</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro-strip" aria-label="Highlights">
+      <div class="strip-item reveal">
+        <strong data-i18n="stripOneTitle">興趣</strong>
+        <span data-i18n="stripOneText">吃美食、旅遊、打籃球</span>
+      </div>
+      <div class="strip-item reveal">
+        <strong data-i18n="stripTwoTitle">座右銘</strong>
+        <span data-i18n="stripTwoText">速度要快，但感受要慢慢調。</span>
+      </div>
+      <div class="strip-item reveal">
+        <strong data-i18n="stripThreeTitle">目前狀態</strong>
+        <span data-i18n="stripThreeText">正在朝智慧醫療長趙系統前進。</span>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">About</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+        <p data-i18n="aboutText">王睿瑜具備醫療跨領域視角，曾經讀過中醫系，理解傳統醫學的思維與照護脈絡；即將攻讀牙醫系，期待把臨床觀察、科技工具與人本服務連結起來。</p>
+      </div>
+      <div class="profile-grid">
+        <article class="glass-panel reveal">
+          <h3 data-i18n="profileTitle">核心優勢</h3>
+          <p data-i18n="profileText">曾經讀過中醫系，擁有中醫背景與跨領域結合能力，也累積多年家教經驗，熟悉國中、高中課綱，並能協助會考、學測與分科測驗準備。</p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="toolTitle">專長</h3>
+          <p data-i18n="toolText">喜歡做輕黏土捏塑，擅長把觀察到的人物表情、食物造型與生活小物，轉化成細緻又有溫度的立體作品。</p>
+        </article>
+        <article class="glass-panel reveal">
+          <h3 data-i18n="missionTitle">未來目標</h3>
+          <p data-i18n="missionText">打造智慧醫療長趙系統，讓照護資料、醫療專業與個人化服務能更有效地串接在一起。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="workEyebrow">Milestones</p>
+        <h2 data-i18n="workTitle">事蹟與亮點</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-card reveal">
+          <span class="year">2026</span>
+          <h3 data-i18n="mOneTitle">城市聲紋互動展</h3>
+          <p data-i18n="mOneText">把捷運、雨聲與夜市叫賣轉換成即時粒子視覺，獲得「最佳沉浸式資料敘事」虛構獎。</p>
+        </article>
+        <article class="timeline-card reveal">
+          <span class="year">2025</span>
+          <h3 data-i18n="mTwoTitle">零摩擦報名系統</h3>
+          <p data-i18n="mTwoText">為一場千人設計年會重做報名流程，將完成率從 61% 提升到 93%。</p>
+        </article>
+        <article class="timeline-card reveal">
+          <span class="year">2024</span>
+          <h3 data-i18n="mThreeTitle">個人品牌實驗室</h3>
+          <p data-i18n="mThreeText">每週發表一個迷你互動作品，累積 52 件微型介面實驗與 18 篇設計筆記。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section metrics">
+      <div class="metric reveal">
+        <span class="counter" data-target="128">0</span>
+        <small data-i18n="metricOne">杯企劃期咖啡</small>
+      </div>
+      <div class="metric reveal">
+        <span class="counter" data-target="36">0</span>
+        <small data-i18n="metricTwo">次公開分享</small>
+      </div>
+      <div class="metric reveal">
+        <span class="counter" data-target="914">0</span>
+        <small data-i18n="metricThree">個微互動影格</small>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-card reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+          <h2 data-i18n="contactTitle">一起做點漂亮又有效的東西。</h2>
+          <p data-i18n="contactText">歡迎聊網站、互動設計、產品敘事、講座合作，或只是交換一份很有個性的電子名片。</p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:hello@ruiyu.example">hello@ruiyu.example</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn / ruiyu-wang</a>
+          <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram / @aurora.yc</a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub / ruiyu-lab</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footer">© 2026 王睿瑜。這是一張用個人設定打造的互動電子名片。</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
